@@ -1,0 +1,12 @@
+name: research-proposal-thesis-zh
+version: 0.10.5
+description: "围绕研究选题，完善研究问题、研究方案与技术路线，完成符合学校要求的开题报告。"
+entry: SKILL.md
+tags:
+- chinese-writing
+- thesis-proposal
+- research-planning
+- academic-writing
+metadata:
+  display_name: "中文开题报告"
+  product_copy: assets/product-copy.json
